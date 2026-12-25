@@ -18,23 +18,23 @@
    * Display font: Hahmlet (editorial serif) + Bodoni Moda (brand mark); Body: Pretendard.
    */
   :root {
-    --bg: #0C0D0C;
-    --surface: #141715;
-    --surface-soft: #172620;
-    --ink: #FFFFFF;
-    --ink-2: #DFE5E2;
-    --ink-3: #BFC9C4;
+    --bg: #F5F6F5;
+    --surface: #FFFFFF;
+    --surface-soft: #EDF1EF;
+    --ink: #151917;
+    --ink-2: #343D39;
+    --ink-3: #5B6661;
     --accent: #1E4A39;
-    --accent-text: #9ED4BC;
-    --accent-dark: #255A45;
+    --accent-text: #1E4A39;
+    --accent-dark: #16382B;
     --accent-ink: #FFFFFF;
-    --line: #2C4037;
-    --line-strong: #3C584B;
-    --chip-bg: #15241E;
-    --shadow: 0 14px 36px rgba(0, 0, 0, 0.56);
+    --line: #DCE2DF;
+    --line-strong: #C2CCC7;
+    --chip-bg: #E8EEEC;
+    --shadow: 0 10px 30px rgba(21, 25, 23, 0.06);
     --radius: 22px;
     --radius-sm: 14px;
-    --logo-filter: brightness(0) invert(0.95);
+    --logo-filter: brightness(0) invert(0.10);
   }
 
   .ico {
@@ -81,7 +81,7 @@
   /* Header Card */
   .hero-card {
     background: var(--surface);
-    border: 1px solid rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(21, 25, 23, 0.08);
     border-radius: var(--radius);
     padding: 24px 22px 22px;
     box-shadow: var(--shadow);
@@ -230,7 +230,7 @@
     color: var(--ink-3);
     line-height: 1.5;
     padding-top: 14px;
-    border-top: 1px solid rgba(255, 255, 255, 0.07);
+    border-top: 1px solid rgba(21, 25, 23, 0.08);
     margin-top: 2px;
   }
 
@@ -244,7 +244,7 @@
     font-size: 13px;
     color: var(--ink-2);
     background: var(--chip-bg);
-    border: 1px solid rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(21, 25, 23, 0.08);
     border-radius: 999px;
     padding: 6px 12px;
     font-weight: 500;
@@ -291,13 +291,13 @@
   .cta-secondary {
     background: var(--surface-soft);
     color: var(--ink);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(21, 25, 23, 0.10);
   }
 
   .cta-outline {
     background: var(--surface-soft);
     color: var(--ink);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(21, 25, 23, 0.10);
   }
 
   /* Category Tabs */
@@ -315,8 +315,8 @@
 
   .tab {
     appearance: none;
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(21, 25, 23, 0.10);
+    background: rgba(21, 25, 23, 0.045);
     color: var(--ink-2);
     border-radius: 999px;
     min-height: 44px;
@@ -360,8 +360,8 @@
     gap: 2px;
     padding: 12px 14px;
     border-radius: 12px;
-    background: rgba(255, 255, 255, 0.035);
-    border: 1px solid rgba(255, 255, 255, 0.06);
+    background: rgba(21, 25, 23, 0.035);
+    border: 1px solid rgba(21, 25, 23, 0.08);
   }
 
   .book-strip-time {
@@ -414,7 +414,7 @@
     display: flex;
     flex-direction: column;
     background: var(--surface);
-    border: 1px solid rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(21, 25, 23, 0.08);
     border-radius: 16px;
     overflow: hidden;
     text-decoration: none;
@@ -482,7 +482,7 @@
   /* Consultation Form (SMS) */
   .consult-card {
     background: var(--surface);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(21, 25, 23, 0.10);
     border-radius: 18px;
     padding: 18px;
     display: flex;
@@ -521,7 +521,7 @@
     min-height: 46px;
     padding: 10px 12px;
     border-radius: 12px;
-    border: 1px solid rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(21, 25, 23, 0.14);
     background: var(--surface-soft);
     color: var(--ink);
     font-family: inherit;
@@ -537,7 +537,7 @@
 
   .field-input::placeholder,
   .field-textarea::placeholder {
-    color: #828E88;
+    color: #79847F;
   }
 
   .field-textarea {
@@ -556,7 +556,7 @@
     min-height: 40px;
     padding: 0 13px;
     border-radius: 999px;
-    border: 1px solid rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(21, 25, 23, 0.14);
     background: var(--surface-soft);
     color: var(--ink-2);
     font-family: inherit;
@@ -576,8 +576,8 @@
     margin-top: 2px;
     padding: 14px;
     border-radius: 14px;
-    background: rgba(30, 74, 57, 0.16);
-    border: 1px solid rgba(158, 212, 188, 0.25);
+    background: rgba(30, 74, 57, 0.07);
+    border: 1px solid rgba(30, 74, 57, 0.22);
     display: flex;
     flex-direction: column;
     gap: 8px;
@@ -598,8 +598,8 @@
     min-height: 270px;
     padding: 12px;
     border-radius: 10px;
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    background: #0C0D0C;
+    border: 1px solid rgba(21, 25, 23, 0.10);
+    background: #F6F8F7;
     color: var(--ink);
     font-family: inherit;
     font-size: 13.5px;
@@ -613,7 +613,7 @@
     gap: 10px;
     margin: 4px 0 0;
     padding-top: 14px;
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    border-top: 1px solid rgba(21, 25, 23, 0.10);
     font-size: 13.5px;
     font-weight: 700;
     color: var(--accent-text);
@@ -940,6 +940,8 @@
 
   /* Sticky Bottom Bar */
   .sticky-bar {
+    background: rgba(255, 255, 255, 0.96);
+    box-shadow: 0 -4px 20px rgba(21, 25, 23, 0.06);
     position: fixed;
     left: 0;
     right: 0;
@@ -1173,7 +1175,6 @@
         <button class="tab" type="button" data-tab="consult">간편 문의</button>
         <button class="tab" type="button" data-tab="faq">대표질문 Q&amp;A</button>
         <button class="tab" type="button" data-tab="location">오시는 길</button>
-        <button class="tab" type="button" data-tab="links">SNS·상담</button>
       </div>
     </nav>
 
@@ -1822,66 +1823,6 @@
       </div>
     </section>
 
-    <!-- Panel: Links -->
-    <section class="panel" id="panel-links">
-      <div class="section-head">
-        <h2 class="section-title">SNS · 상담 채널</h2>
-        <span class="section-sub">바로 연결</span>
-      </div>
-
-      <div class="link-list">
-        <a class="link-item" href="https://form.naver.com/response/tjbFDhm-m44iNUAmlkOAbg" target="_blank" rel="noopener">
-          <div>
-            <div class="link-title">사전질문지 작성 (네이버 폼)</div>
-            <div class="link-desc">현장 정보 남기고 빠른 상담 예약</div>
-          </div>
-          <span class="link-arrow">↗</span>
-        </a>
-        <a class="link-item" href="https://booking.naver.com/booking/13/bizes/871993" target="_blank" rel="noopener">
-          <div>
-            <div class="link-title">네이버 상담 예약</div>
-            <div class="link-desc">방문 상담 일정 선택</div>
-          </div>
-          <span class="link-arrow">↗</span>
-        </a>
-        <a class="link-item" href="https://blog.naver.com/arch_d01" target="_blank" rel="noopener">
-          <div>
-            <div class="link-title">아크디자인스튜디오 블로그</div>
-            <div class="link-desc">시공사례 58편 이상 보기</div>
-          </div>
-          <span class="link-arrow">↗</span>
-        </a>
-        <a class="link-item" href="https://www.instagram.com/archdesign_official/" target="_blank" rel="noopener">
-          <div>
-            <div class="link-title">아크디자인 공식 인스타그램</div>
-            <div class="link-desc">@archdesign_official</div>
-          </div>
-          <span class="link-arrow">↗</span>
-        </a>
-        <a class="link-item" href="https://www.instagram.com/arch_uyoung/" target="_blank" rel="noopener">
-          <div>
-            <div class="link-title">송유영 실장 인스타그램</div>
-            <div class="link-desc">@arch_uyoung</div>
-          </div>
-          <span class="link-arrow">↗</span>
-        </a>
-        <a class="link-item" href="https://remodeling.hanssem.com/expert/00037871" target="_blank" rel="noopener">
-          <div>
-            <div class="link-title">한샘몰 송유영 실장 프로필</div>
-            <div class="link-desc">고객 후기 ★5.0 · BEST RD 인증 · 시공 콘텐츠</div>
-          </div>
-          <span class="link-arrow">↗</span>
-        </a>
-        <a class="link-item" href="https://remodeling.hanssem.com/shop/2166" target="_blank" rel="noopener">
-          <div>
-            <div class="link-title">한샘몰 대리점 페이지</div>
-            <div class="link-desc">한샘리하우스 아크디자인 스튜디오</div>
-          </div>
-          <span class="link-arrow">↗</span>
-        </a>
-      </div>
-    </section>
-
     <div class="footer-edit" style="color:var(--ink-3);font-size:12.5px;">
       © ARCH DESIGN STUDIO · 송유영 실장
     </div>
@@ -1919,7 +1860,7 @@
       </div>
 
       <div class="biz-actions">
-        <a class="cta-btn cta-primary" id="saveVcf" href="#" download="송유영_아크디자인스튜디오.vcf">연락처 저장</a>
+        <a class="cta-btn cta-primary" id="saveVcf" href="contact.vcf" type="text/vcard">연락처 저장</a>
         <a class="cta-btn cta-secondary" href="tel:01099816921">전화 걸기</a>
       </div>
     </div>
@@ -1981,7 +1922,7 @@
     "END:VCARD"
   ].join("\r\n");
   const vcfBlob = new Blob([vcf], { type: "text/vcard;charset=utf-8" });
-  document.getElementById("saveVcf").href = URL.createObjectURL(vcfBlob);
+  // Static contact.vcf handles native mobile Add-to-Contacts reliably
 
   // Sticky button jumps straight to consultation form tab
   const goConsultBtn = document.getElementById("goConsultBtn");
