@@ -1,0 +1,2174 @@
+<!doctype html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;600;700&display=swap" rel="stylesheet">
+<title>아크디자인스튜디오 · 송유영 실장</title>
+<style>
+  /*
+   * Chosen look: Architectural Matte Black + Deep Pine Green.
+   * Ground: matte carbon black (#0C0D0C)
+   * Surface: deep charcoal (#141715) / soft pine-charcoal (#192420)
+   * Ink: crisp warm alabaster (#F4F1EA) / muted stone (#BDBCB6)
+   * Accent: rich British racing deep green (#1E4A39) & subtle moss highlight (#84B09C for text/icons)
+   * Display font: Hahmlet (editorial serif) + Bodoni Moda (brand mark); Body: Pretendard.
+   */
+  :root {
+    --bg: #0C0D0C;
+    --surface: #141715;
+    --surface-soft: #172620;
+    --ink: #FFFFFF;
+    --ink-2: #DFE5E2;
+    --ink-3: #BFC9C4;
+    --accent: #1E4A39;
+    --accent-text: #9ED4BC;
+    --accent-dark: #255A45;
+    --accent-ink: #FFFFFF;
+    --line: #2C4037;
+    --line-strong: #3C584B;
+    --chip-bg: #15241E;
+    --shadow: 0 14px 36px rgba(0, 0, 0, 0.56);
+    --radius: 22px;
+    --radius-sm: 14px;
+    --logo-filter: brightness(0) invert(0.95);
+  }
+
+  .ico {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    display: inline-block;
+    vertical-align: middle;
+  }
+
+  .ico-ig {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    display: inline-block;
+    color: var(--accent-text);
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+    line-height: 1.5;
+    overflow-x: hidden;
+  }
+
+  body {
+    padding-bottom: calc(96px + env(safe-area-inset-bottom));
+  }
+
+  .wrap {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 16px 16px 24px;
+  }
+
+  /* Header Card */
+  .hero-card {
+    background: var(--surface);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: var(--radius);
+    padding: 24px 22px 22px;
+    box-shadow: var(--shadow);
+    position: relative;
+  }
+
+  .hero-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+  }
+
+  .brand-logo {
+    width: 28px;
+    height: 44px;
+    object-fit: contain;
+    filter: var(--logo-filter);
+    flex-shrink: 0;
+  }
+
+  .brand-text {
+    font-family: "Bodoni Moda", "Hahmlet", Georgia, serif;
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    color: var(--ink-2);
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .btn-card-toggle {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--surface-soft);
+    color: var(--ink);
+    border-radius: 999px;
+    min-height: 44px;
+    padding: 0 16px;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: transform 0.12s ease, background 0.15s ease;
+  }
+
+  .btn-card-toggle:active {
+    transform: scale(0.96);
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  @media (min-width: 720px) {
+    .hero-card {
+      padding: 28px 32px;
+    }
+    .hero-grid {
+      grid-template-columns: minmax(0, 1.35fr) minmax(240px, 0.65fr);
+      align-items: end;
+      gap: 24px;
+    }
+  }
+
+  .identity {
+    min-width: 0;
+  }
+
+  .name-row {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: 0;
+  }
+
+  .name {
+    font-family: "Hahmlet", "Pretendard", serif;
+    font-size: 31px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin: 0;
+    line-height: 1.2;
+  }
+
+  .role {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--accent-text);
+  }
+
+  .tagline {
+    margin: 6px 0 18px;
+    font-size: 14.5px;
+    color: var(--ink-3);
+    line-height: 1.45;
+  }
+
+  .contact-row {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+
+  .contact-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    min-height: 36px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    font-family: inherit;
+    cursor: pointer;
+    width: fit-content;
+  }
+
+  .contact-pill .ico {
+    color: var(--accent-text);
+  }
+
+  .meta-line {
+    font-size: 13px;
+    color: var(--ink-3);
+    line-height: 1.5;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+    margin-top: 2px;
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .tag {
+    font-size: 13px;
+    color: var(--ink-2);
+    background: var(--chip-bg);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-weight: 500;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .hero-sub-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+  }
+
+  .cta-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 50px;
+    padding: 0 14px;
+    border-radius: 13px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: transform 0.12s ease, opacity 0.15s ease;
+  }
+
+  .cta-btn:active {
+    transform: scale(0.97);
+    opacity: 0.9;
+  }
+
+  .cta-primary {
+    background: var(--accent);
+    color: var(--accent-ink);
+    font-size: 15.5px;
+  }
+
+  .cta-secondary {
+    background: var(--surface-soft);
+    color: var(--ink);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .cta-outline {
+    background: var(--surface-soft);
+    color: var(--ink);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  /* Category Tabs */
+  .tabs-wrap {
+    margin: 18px 0 16px;
+    padding: 2px 0 4px;
+  }
+
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .tab {
+    appearance: none;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--ink-2);
+    border-radius: 999px;
+    min-height: 44px;
+    padding: 0 14px;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+  }
+
+  .tab:active {
+    transform: scale(0.96);
+  }
+
+  .tab.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--accent-ink);
+  }
+
+  /* Panels */
+  .panel {
+    display: none;
+    animation: fadeIn 0.2s ease;
+  }
+
+  .panel.active {
+    display: block;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .book-strip {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .book-strip-time {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .book-strip-note {
+    font-size: 13px;
+    color: var(--ink-3);
+  }
+
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 6px 2px 12px;
+  }
+
+  .section-title {
+    font-family: "Hahmlet", "Pretendard", serif;
+    font-size: 19px;
+    font-weight: 700;
+    margin: 0;
+  }
+
+  .section-sub {
+    font-size: 13px;
+    color: var(--ink-3);
+    font-weight: 500;
+  }
+
+  /* Portfolio List — 2-column grid even on mobile */
+  .project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  @media (min-width: 720px) {
+    .project-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+  }
+
+  .project-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--surface);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 16px;
+    overflow: hidden;
+    text-decoration: none;
+    color: var(--ink);
+    transition: transform 0.12s ease, border-color 0.15s ease;
+    min-width: 0;
+  }
+
+  .project-card:active {
+    transform: scale(0.98);
+    border-color: var(--accent-text);
+  }
+
+  .project-thumb {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+    background: var(--surface-soft);
+  }
+
+  .project-body {
+    padding: 12px 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .project-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    font-size: 12.5px;
+    color: var(--accent-text);
+    font-weight: 700;
+  }
+
+  .project-title {
+    font-size: 14.5px;
+    font-weight: 700;
+    margin: 1px 0 0;
+    line-height: 1.35;
+    word-break: keep-all;
+  }
+
+  .project-note {
+    font-size: 13px;
+    color: var(--ink-3);
+    margin: 0;
+    line-height: 1.4;
+  }
+
+  .empty-note {
+    margin-top: 14px;
+    background: var(--surface-soft);
+    border: 1px dashed var(--line);
+    border-radius: 16px;
+    padding: 14px 16px;
+    font-size: 13px;
+    color: var(--ink-2);
+    line-height: 1.55;
+  }
+
+  /* Consultation Form (SMS) */
+  .consult-card {
+    background: var(--surface);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .consult-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  @media (max-width: 420px) {
+    .consult-row {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .field-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink-2);
+  }
+
+  .field-input,
+  .field-textarea {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 46px;
+    padding: 10px 12px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: var(--surface-soft);
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 14.5px;
+    outline: none;
+    transition: border-color 0.15s ease;
+  }
+
+  .field-input:focus,
+  .field-textarea:focus {
+    border-color: var(--accent-text);
+  }
+
+  .field-input::placeholder,
+  .field-textarea::placeholder {
+    color: #828E88;
+  }
+
+  .field-textarea {
+    min-height: 84px;
+    resize: vertical;
+    line-height: 1.5;
+  }
+
+  .chip-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+
+  .chip-btn {
+    min-height: 40px;
+    padding: 0 13px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: var(--surface-soft);
+    color: var(--ink-2);
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  }
+
+  .chip-btn.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #FFFFFF;
+  }
+
+  .sms-box {
+    margin-top: 2px;
+    padding: 14px;
+    border-radius: 14px;
+    background: rgba(30, 74, 57, 0.16);
+    border: 1px solid rgba(158, 212, 188, 0.25);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .sms-box-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--accent-text);
+  }
+
+  .sms-preview {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 270px;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: #0C0D0C;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 13.5px;
+    line-height: 1.6;
+    resize: none;
+  }
+
+  .consult-divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 4px 0 0;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--accent-text);
+  }
+
+  .sub-field {
+    margin-top: 4px;
+  }
+
+  .sub-field.hidden {
+    display: none;
+  }
+
+  .sms-actions {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .sms-tip {
+    font-size: 12.5px;
+    color: var(--ink-3);
+    margin: 0;
+    line-height: 1.45;
+  }
+
+  /* Process */
+  .card-box {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 18px;
+    margin-bottom: 12px;
+  }
+
+  .pay-bar {
+    display: grid;
+    grid-template-columns: 20fr 35fr 35fr 10fr;
+    gap: 4px;
+    height: 14px;
+    border-radius: 999px;
+    overflow: hidden;
+    margin: 12px 0 14px;
+  }
+
+  .pay-bar span:nth-child(1) { background: #1E4A39; }
+  .pay-bar span:nth-child(2) { background: #2D6650; }
+  .pay-bar span:nth-child(3) { background: #4E826E; }
+  .pay-bar span:nth-child(4) { background: #84B09C; }
+
+  .pay-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  @media (min-width: 640px) {
+    .pay-grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  .pay-item {
+    background: var(--surface-soft);
+    border-radius: 12px;
+    padding: 10px 12px;
+  }
+
+  .pay-pct {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--ink);
+  }
+
+  .pay-label {
+    font-size: 13px;
+    color: var(--ink-2);
+    font-weight: 600;
+  }
+
+  .step-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .step-row {
+    display: grid;
+    grid-template-columns: 36px 1fr;
+    gap: 12px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+    align-items: start;
+  }
+
+  .step-row:last-child {
+    border-bottom: 0;
+    padding-bottom: 2px;
+  }
+
+  .step-num {
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    background: var(--surface-soft);
+    color: var(--accent-text);
+    font-weight: 800;
+    font-size: 13px;
+    display: grid;
+    place-items: center;
+  }
+
+  .step-title {
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0 0 3px;
+  }
+
+  .step-desc {
+    font-size: 14px;
+    color: var(--ink-2);
+    margin: 0;
+    line-height: 1.65;
+  }
+
+  /* FAQ Accordion */
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .faq-item {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    overflow: hidden;
+  }
+
+  .faq-q {
+    width: 100%;
+    appearance: none;
+    background: none;
+    border: 0;
+    padding: 18px;
+    min-height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    text-align: left;
+    color: var(--ink);
+    font-size: 15.5px;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+  }
+
+  .faq-q span.badge {
+    color: var(--accent-text);
+    margin-right: 6px;
+    font-weight: 800;
+  }
+
+  .faq-q .chev {
+    color: var(--ink-3);
+    font-size: 14px;
+    transition: transform 0.2s ease;
+    flex-shrink: 0;
+  }
+
+  .faq-item.open .faq-q .chev {
+    transform: rotate(180deg);
+  }
+
+  .faq-a {
+    display: none;
+    padding: 14px 18px 18px;
+    font-size: 14.5px;
+    color: var(--ink-2);
+    line-height: 1.65;
+    border-top: 1px solid var(--line);
+  }
+
+  .faq-item.open .faq-a {
+    display: block;
+  }
+
+  /* Location */
+  .map-frame {
+    width: 100%;
+    height: 240px;
+    border: 0;
+    border-radius: 14px;
+    background: var(--surface-soft);
+    display: block;
+    margin-bottom: 14px;
+  }
+
+  .info-row {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 11px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .info-row:last-of-type {
+    border-bottom: 0;
+  }
+
+  .info-label {
+    font-size: 13px;
+    color: var(--ink-3);
+    font-weight: 700;
+  }
+
+  .info-val {
+    font-size: 15px;
+    color: var(--ink);
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  .btn-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 14px;
+  }
+
+  @media (min-width: 640px) {
+    .btn-row {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  .mini-btn {
+    appearance: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50px;
+    padding: 0 14px;
+    border-radius: 13px;
+    border: 1px solid var(--line-strong);
+    background: var(--surface-soft);
+    color: var(--ink);
+    font-size: 15px;
+    font-weight: 700;
+    font-family: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.12s ease;
+  }
+
+  .mini-btn:active {
+    transform: scale(0.97);
+  }
+
+  /* Links Grid */
+  .link-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .link-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 66px;
+    padding: 14px 18px;
+    background: var(--surface);
+    border: 1px solid var(--line-strong);
+    border-radius: 16px;
+    color: var(--ink);
+    text-decoration: none;
+    transition: transform 0.12s ease, border-color 0.15s ease;
+  }
+
+  .link-item:active {
+    transform: scale(0.98);
+    border-color: var(--accent-text);
+  }
+
+  .link-title {
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  .link-desc {
+    font-size: 13.5px;
+    color: var(--ink-2);
+  }
+
+  .link-arrow {
+    font-size: 16px;
+    color: var(--ink-3);
+    font-weight: 700;
+  }
+
+  .footer-edit {
+    text-align: center;
+    margin-top: 22px;
+  }
+
+  .footer-edit a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 16px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink-2);
+    text-decoration: none;
+    border: 1px solid var(--line);
+    background: var(--surface);
+  }
+
+  /* Sticky Bottom Bar */
+  .sticky-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--surface);
+    border-top: 1px solid var(--line);
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    z-index: 40;
+  }
+
+  .sticky-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .sticky-copy strong {
+    display: block;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 1.3;
+  }
+
+  .sticky-copy span {
+    display: block;
+    font-size: 12px;
+    color: var(--ink-2);
+  }
+
+  .sticky-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 0 18px;
+    border-radius: 12px;
+    background: var(--surface-soft);
+    border: 1px solid var(--line-strong);
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 14.5px;
+    font-weight: 700;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  /* Modal Business Card */
+  .modal-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 13, 11, 0.62);
+    z-index: 80;
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .modal-backdrop.open {
+    display: flex;
+  }
+
+  .biz-modal {
+    width: 100%;
+    max-width: 390px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 24px 22px 20px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+    animation: fadeIn 0.18s ease;
+  }
+
+  .biz-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 18px;
+  }
+
+  .biz-logo {
+    width: 38px;
+    height: 60px;
+    object-fit: contain;
+    filter: var(--logo-filter);
+  }
+
+  .btn-close {
+    appearance: none;
+    width: 44px;
+    height: 44px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--surface-soft);
+    color: var(--ink);
+    font-size: 18px;
+    cursor: pointer;
+  }
+
+  .biz-studio {
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    color: var(--accent-text);
+    font-weight: 700;
+    margin-bottom: 4px;
+  }
+
+  .biz-name {
+    font-size: 26px;
+    font-weight: 800;
+    margin: 0;
+    line-height: 1.25;
+  }
+
+  .biz-role {
+    font-size: 14px;
+    color: var(--ink-2);
+    margin: 4px 0 18px;
+  }
+
+  .biz-details {
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding: 12px 0;
+    margin-bottom: 16px;
+    font-size: 13.5px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .biz-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .biz-actions .cta-btn {
+    min-height: 46px;
+    font-size: 14px;
+    border: 0;
+    cursor: pointer;
+    font-family: inherit;
+  }
+
+  /* Toast */
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: calc(82px + env(safe-area-inset-bottom));
+    transform: translateX(-50%) translateY(10px);
+    background: var(--ink);
+    color: var(--bg);
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-size: 13.5px;
+    font-weight: 600;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.18s ease, transform 0.18s ease;
+    z-index: 120;
+    white-space: nowrap;
+  }
+
+  .toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- Hero Profile Card -->
+    <header class="hero-card">
+      <div class="hero-top">
+        <div class="brand">
+          <img class="brand-logo" src="logo.png" alt="아크디자인스튜디오 로고">
+          <span class="brand-text">ARCH DESIGN STUDIO</span>
+        </div>
+        <button class="btn-card-toggle" id="openBizCard" type="button">명함 보기</button>
+      </div>
+
+      <div class="hero-grid">
+        <div class="identity">
+          <div class="name-row">
+            <h1 class="name">송유영</h1>
+            <span class="role">실장</span>
+          </div>
+          <p class="tagline">한샘리하우스 아크디자인스튜디오</p>
+
+          <div class="contact-row">
+            <a class="contact-pill" href="tel:01099816921">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              010-9981-6921
+            </a>
+            <span class="contact-pill" style="user-select:all;cursor:text;">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              arch_d01@naver.com
+            </span>
+          </div>
+
+          <p class="meta-line">한샘 BEST RD · 5년차 경력 · 후기 ★5.0 · 바스 공사 TOP</p>
+        </div>
+
+        <div class="hero-actions">
+          <div class="book-strip">
+            <span class="book-strip-time">상담시간 월~토 09:30 – 18:30</span>
+            <span class="book-strip-note">현장 시 통화가 어려우니 문자 남겨 주세요</span>
+          </div>
+          <a class="cta-btn cta-primary" href="https://booking.naver.com/booking/13/bizes/871993" target="_blank" rel="noopener">네이버 상담 예약 ↗</a>
+          <div class="hero-sub-actions">
+            <a class="cta-btn cta-secondary" href="https://blog.naver.com/arch_d01" target="_blank" rel="noopener">아크 블로그 ↗</a>
+            <a class="cta-btn cta-outline" href="https://www.instagram.com/archdesign_official/" target="_blank" rel="noopener">
+              <svg class="ico-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              인스타그램 ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Scrollable Category Tabs -->
+    <nav class="tabs-wrap" aria-label="카테고리">
+      <div class="tabs" id="tabs">
+        <button class="tab active" type="button" data-tab="projects">시공사례</button>
+        <button class="tab" type="button" data-tab="reviews">이력·후기 ★5.0</button>
+        <button class="tab" type="button" data-tab="process">진행절차</button>
+        <button class="tab" type="button" data-tab="consult">간편 문의</button>
+        <button class="tab" type="button" data-tab="faq">대표질문 Q&amp;A</button>
+        <button class="tab" type="button" data-tab="location">오시는 길</button>
+        <button class="tab" type="button" data-tab="links">SNS·상담</button>
+      </div>
+    </nav>
+
+    <!-- Panel: Projects (First & Default) -->
+    <section class="panel active" id="panel-projects">
+      <div class="section-head">
+        <h2 class="section-title">최근 시공사례</h2>
+        <span class="section-sub">ARCH PROJECT</span>
+      </div>
+
+      <div class="project-grid">
+        <a class="project-card" href="https://blog.naver.com/PostView.naver?blogId=arch_d01&logNo=224488900190" target="_blank" rel="noopener">
+          <img class="project-thumb" src="proj1.jpg" alt="휘경SK뷰아파트 34평">
+          <div class="project-body">
+            <div class="project-meta"><span>동대문구 · 34평</span><span>2026.11 ↗</span></div>
+            <div class="project-title">휘경SK뷰아파트 34평</div>
+            <p class="project-note">홈카페장과 간살중문, 아일랜드 포인트</p>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://blog.naver.com/PostView.naver?blogId=arch_d01&logNo=224467292829" target="_blank" rel="noopener">
+          <img class="project-thumb" src="proj2.jpg" alt="별내자이더스타 41평">
+          <div class="project-body">
+            <div class="project-meta"><span>남양주 · 41평</span><span>2026.11 ↗</span></div>
+            <div class="project-title">별내자이더스타 41평</div>
+            <p class="project-note">대면형 주방과 넉넉한 맞춤 수납</p>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://blog.naver.com/PostView.naver?blogId=arch_d01&logNo=224328086189" target="_blank" rel="noopener">
+          <img class="project-thumb" src="proj3.jpg" alt="답십리 래미안위브 51평">
+          <div class="project-body">
+            <div class="project-meta"><span>동대문구 · 51평</span><span>2026.06 ↗</span></div>
+            <div class="project-title">답십리 래미안위브 51평</div>
+            <p class="project-note">대형 평수 전체 아파트 리모델링</p>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://blog.naver.com/PostView.naver?blogId=arch_d01&logNo=224382201445" target="_blank" rel="noopener">
+          <img class="project-thumb" src="proj4.jpg" alt="성수 롯데캐슬파크 38평">
+          <div class="project-body">
+            <div class="project-meta"><span>성동구 · 38평</span><span>2026.08 ↗</span></div>
+            <div class="project-title">성수 롯데캐슬파크 38평</div>
+            <p class="project-note">전체 아파트 리모델링 사례</p>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://blog.naver.com/PostView.naver?blogId=arch_d01&logNo=224192943925" target="_blank" rel="noopener">
+          <img class="project-thumb" src="proj5.jpg" alt="광진구 더샵 스타시티 53평">
+          <div class="project-body">
+            <div class="project-meta"><span>광진구 · 53평</span><span>2026.02 ↗</span></div>
+            <div class="project-title">광진구 더샵 스타시티 53평</div>
+            <p class="project-note">대형 평수 전체 아파트 리모델링</p>
+          </div>
+        </a>
+
+        <a class="project-card" href="https://blog.naver.com/PostView.naver?blogId=arch_d01&logNo=224121693429" target="_blank" rel="noopener">
+          <img class="project-thumb" src="proj6.jpg" alt="다산 한양수자인리버팰리스 33평">
+          <div class="project-body">
+            <div class="project-meta"><span>남양주 · 33평</span><span>2025.12 ↗</span></div>
+            <div class="project-title">다산 한양수자인리버팰리스 33평</div>
+            <p class="project-note">전체 리모델링 시공 사례</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Panel: Reviews & Credentials -->
+    <section class="panel" id="panel-reviews">
+      <div class="section-head">
+        <h2 class="section-title">한샘 공식 이력 · 고객 후기</h2>
+        <span class="section-sub">★ 5.0 / 5.0</span>
+      </div>
+
+      <div class="card-box">
+        <div class="info-label" style="margin-bottom:8px;">자격 인증 · 수상</div>
+        <div class="tags">
+          <span class="tag">26.09 상봉 BEST RD</span>
+          <span class="tag">25.08 상봉점 BEST RD</span>
+          <span class="tag">25.01 상봉점 BEST RD</span>
+          <span class="tag">한샘 상품자문단 1기</span>
+          <span class="tag">바스 공사 TOP</span>
+        </div>
+        <p style="margin:12px 0 0;font-size:13px;color:var(--ink-2);line-height:1.55;">
+          유로키친 스페셜·유로 부엌·수납 통합·누보핏 바스·창호 전문 교육 수료
+        </p>
+      </div>
+
+      <div class="card-box">
+        <div class="info-label" style="margin-bottom:10px;">실제 시공 고객 후기 (한샘몰)</div>
+        <div class="info-row">
+          <span class="info-label">10–20평형 아파트 · ★ 5.0</span>
+          <span class="info-val" style="font-weight:500;">"과도한 영업 없이 고객 입장에서 필요한 부분을 생각해 최선을 다해 상담해주셨어요. 3D 프로그램도 잘 다루시고 현실적인 조언도 많이 해 주셨습니다."</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">30평형 아파트 · ★ 5.0</span>
+          <span class="info-val" style="font-weight:500;">"안목과 경험을 통해 가장 어울리는 디자인·색상·재질을 추천해 주셨고, 바뀐 집 구조가 생활에 편리하게 효율적으로 설계돼 대만족이에요."</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">주방 시공 · ★ 5.0</span>
+          <span class="info-val" style="font-weight:500;">"공사 시작부터 끝까지 전처리와 마무리를 깔끔하게 챙겨 주셔서 다른 업체들과 정말 비교되었습니다."</span>
+        </div>
+        <div class="btn-row" style="grid-template-columns:1fr;">
+          <a class="mini-btn" href="https://remodeling.hanssem.com/expert/00037871" target="_blank" rel="noopener">한샘몰에서 후기 전체 보기 ↗</a>
+        </div>
+      </div>
+
+      <div class="card-box">
+        <div class="info-label" style="margin-bottom:8px;">상담 가능 지역</div>
+        <div class="tags">
+          <span class="tag">동대문구</span>
+          <span class="tag">성동구</span>
+          <span class="tag">광진구</span>
+          <span class="tag">중구</span>
+          <span class="tag">성북구</span>
+          <span class="tag">중랑구</span>
+          <span class="tag">강동구</span>
+          <span class="tag">송파구</span>
+          <span class="tag">남양주시</span>
+          <span class="tag">구리시</span>
+          <span class="tag">하남시</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Panel: Process -->
+    <section class="panel" id="panel-process">
+      <div class="section-head">
+        <h2 class="section-title">진행 절차</h2>
+        <span class="section-sub">평균 공사 기간 4~5주</span>
+      </div>
+
+      <div class="card-box step-list">
+        <div class="step-row">
+          <div class="step-num">1</div>
+          <div>
+            <p class="step-title">예약 신청</p>
+            <p class="step-desc">간편 문의(문자)·네이버 예약·전화·문자로 접수해 주시면 2~3일 내 순차적으로 해피콜 드립니다.</p>
+          </div>
+        </div>
+        <div class="step-row">
+          <div class="step-num">2</div>
+          <div>
+            <p class="step-title">1차 도면 상담 (1~2시간)</p>
+            <p class="step-desc">대리점 매장 또는 한샘디자인파크(건대·논현·상봉)에서 도면을 기준으로 가견적 상담을 진행합니다. 한샘디자인파크는 사전예약 필수입니다.</p>
+          </div>
+        </div>
+        <div class="step-row">
+          <div class="step-num">3</div>
+          <div>
+            <p class="step-title">1차 실측 상담 (약 1시간)</p>
+            <p class="step-desc">현장 방문 실측을 진행하며 창호·에어컨 등 현장 변수를 함께 확인합니다.</p>
+          </div>
+        </div>
+        <div class="step-row">
+          <div class="step-num">4</div>
+          <div>
+            <p class="step-title">2차 견적 상담 (약 2시간)</p>
+            <p class="step-desc">실측 기준 상세 견적과 디자인을 대면으로 안내드리고 계약 여부를 결정합니다.</p>
+          </div>
+        </div>
+        <div class="step-row">
+          <div class="step-num">5</div>
+          <div>
+            <p class="step-title">계약 및 2차 최종 실측</p>
+            <p class="step-desc">계약 진행 시 상세 견적서·작업지시서·3D 렌더링을 공유하고, 현장소장·PM과 최종 실측을 진행합니다.</p>
+          </div>
+        </div>
+        <div class="step-row">
+          <div class="step-num">6</div>
+          <div>
+            <p class="step-title">자재 미팅 및 가구 구성 (2~3시간)</p>
+            <p class="step-desc">공사 2주 전까지 최종 자재와 가구 내부 구성을 함께 확정합니다.</p>
+          </div>
+        </div>
+        <div class="step-row">
+          <div class="step-num">7</div>
+          <div>
+            <p class="step-title">공사 진행 (평균 4~5주)</p>
+            <p class="step-desc">입주민동의서는 공사 1주 전(확장 공사 시 1개월 전)에 진행하며, 필요 시 현장 미팅을 병행합니다.</p>
+          </div>
+        </div>
+        <div class="step-row">
+          <div class="step-num">8</div>
+          <div>
+            <p class="step-title">공사 완료 및 1년 AS</p>
+            <p class="step-desc">인수인계 후 1년간 AS 관리를 진행하며, 이후에도 유상 AS가 가능합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Panel: FAQ -->
+    <section class="panel" id="panel-faq">
+      <div class="section-head">
+        <h2 class="section-title">자주 묻는 질문 TOP 5</h2>
+        <span class="section-sub">상담 전 체크</span>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q" type="button">
+            <span><span class="badge">Q1</span>상담 전 미리 준비할 것이 있나요?</span>
+            <span class="chev">▼</span>
+          </button>
+          <div class="faq-a">
+            아파트명·평형, 대략적인 예산, 원하시는 컨셉 이미지 몇 가지를 준비해 오시면 상담이 훨씬 빠르게 진행됩니다. 주택이나 빌라는 세움터 도면을 미리 준비해 주시면 도움이 됩니다.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button">
+            <span><span class="badge">Q2</span>공사 기간은 보통 얼마나 걸리나요?</span>
+            <span class="chev">▼</span>
+          </button>
+          <div class="faq-a">
+            전체 리모델링 기준 평균 4~5주 소요되며 공사 범위에 따라 달라질 수 있습니다. 확장 공사가 포함되면 최소 1개월 전부터 입주민동의서 등 사전 준비가 필요합니다.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button">
+            <span><span class="badge">Q3</span>부분 인테리어도 상담 가능한가요?</span>
+            <span class="chev">▼</span>
+          </button>
+          <div class="faq-a">
+            네, 공사 내용에 따라 부분 인테리어도 가능합니다. 다만 현장 변수가 많은 인테리어 특성상 단순 금액 안내만으로 견적을 확정하기는 어렵습니다.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button">
+            <span><span class="badge">Q4</span>상담 예약 후 연락은 언제 오나요?</span>
+            <span class="chev">▼</span>
+          </button>
+          <div class="faq-a">
+            사전질문지 제출 또는 예약 신청 후 2~3일 이내에 접수 순서대로 해피콜 드립니다. 현장 일정으로 즉시 통화가 어려울 수 있는 점 양해 부탁드립니다.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button">
+            <span><span class="badge">Q5</span>AS는 어떻게 진행되나요?</span>
+            <span class="chev">▼</span>
+          </button>
+          <div class="faq-a">
+            공사 완료 후 1년 동안 무상 AS 관리를 진행합니다(고객 부주의 제외). 한샘 제품 AS 및 일부 부품 교체는 한샘 AS센터(1588-0900)로 문의하실 수 있습니다.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Panel: Consultation Form (SMS) -->
+    <section class="panel" id="panel-consult">
+      <div class="section-head">
+        <h2 class="section-title">간편 문의</h2>
+        <span class="section-sub">문자 바로 전송</span>
+      </div>
+
+      <p class="sms-tip" style="margin:0 0 12px;padding:10px 14px;border-radius:12px;background:rgba(30,74,57,0.16);border:1px solid rgba(158,212,188,0.22);color:var(--ink-2);font-size:13px;">※ 견적 문의 접수 후 <b style="color:var(--accent-text);">2~3일 이내</b>에 순차적으로 해피콜 드려요.</p>
+
+      <div class="consult-card">
+        <div class="consult-row">
+          <label class="field">
+            <span class="field-label">성함</span>
+            <input class="field-input" id="cName" type="text" placeholder="예: 김민지">
+          </label>
+          <label class="field">
+            <span class="field-label">연락처</span>
+            <input class="field-input" id="cPhone" type="tel" placeholder="예: 010-1234-5678">
+          </label>
+        </div>
+
+        <label class="field">
+          <span class="field-label">현장 지역 · 아파트명</span>
+          <input class="field-input" id="cApt" type="text" placeholder="예: 동대문구 답십리 래미안위브">
+        </label>
+
+        <div class="field">
+          <span class="field-label">평형대</span>
+          <div class="chip-group" data-group="size">
+            <button type="button" class="chip-btn" data-val="20평대">20평대</button>
+            <button type="button" class="chip-btn active" data-val="30평대">30평대</button>
+            <button type="button" class="chip-btn" data-val="40평대">40평대</button>
+            <button type="button" class="chip-btn" data-val="50평대 이상">50평대+</button>
+            <button type="button" class="chip-btn" data-val="기타/미정">기타</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <span class="field-label">공사 범위 (탭을 눌러 주세요)</span>
+          <div class="chip-group" data-group="scope">
+            <button type="button" class="chip-btn active" data-val="전체 리모델링">전체 리모델링</button>
+            <button type="button" class="chip-btn" data-val="부엌">부엌</button>
+            <button type="button" class="chip-btn" data-val="욕실">욕실</button>
+            <button type="button" class="chip-btn" data-val="부분공사">부분공사</button>
+          </div>
+        </div>
+
+        <div class="consult-row">
+          <label class="field">
+            <span class="field-label">예상 예산</span>
+            <input class="field-input" id="cBudget" type="text" placeholder="예: 4천만원대 / 미정">
+          </label>
+          <label class="field">
+            <span class="field-label">공사 희망 시기</span>
+            <input class="field-input" id="cDate" type="text" placeholder="예: 2027년 3월">
+          </label>
+        </div>
+
+        <!-- Scope: 전체 리모델링 -->
+        <div id="secFull" style="display:flex;flex-direction:column;gap:14px;">
+          <div class="consult-divider">전체 리모델링 세부 항목</div>
+
+          <div class="field">
+            <span class="field-label">확장 여부</span>
+            <div class="chip-group" data-group="expand">
+              <button type="button" class="chip-btn" data-val="진행">진행</button>
+              <button type="button" class="chip-btn" data-val="미진행">미진행</button>
+              <button type="button" class="chip-btn active" data-val="미정">미정</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="field-label">창호(샷시) 진행 여부</span>
+            <div class="chip-group" data-group="window">
+              <button type="button" class="chip-btn" data-val="전체 교체">전체 교체</button>
+              <button type="button" class="chip-btn" data-val="부분 교체">부분 교체</button>
+              <button type="button" class="chip-btn" data-val="미진행">미진행</button>
+              <button type="button" class="chip-btn active" data-val="미정">미정</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="field-label">시스템에어컨</span>
+            <div class="chip-group" data-group="ac">
+              <button type="button" class="chip-btn" data-val="진행">진행</button>
+              <button type="button" class="chip-btn" data-val="미진행">미진행</button>
+              <button type="button" class="chip-btn active" data-val="미정">미정</button>
+            </div>
+            <div class="sub-field" id="acDetailWrap">
+              <div class="consult-row">
+                <input class="field-input" id="cAcCount" type="text" placeholder="예: 4대 (거실+방3)">
+                <input class="field-input" id="cAcBrand" type="text" placeholder="선호 브랜드 (예: LG/삼성)">
+              </div>
+            </div>
+          </div>
+
+          <div class="consult-row">
+            <div class="field">
+              <span class="field-label">욕실 (거실)</span>
+              <div class="chip-group" data-group="bathLiving">
+                <button type="button" class="chip-btn" data-val="전체 철거">전체 철거</button>
+                <button type="button" class="chip-btn" data-val="덧방">덧방</button>
+                <button type="button" class="chip-btn" data-val="미진행">미진행</button>
+                <button type="button" class="chip-btn active" data-val="미정">미정</button>
+              </div>
+            </div>
+            <div class="field">
+              <span class="field-label">욕실 (안방)</span>
+              <div class="chip-group" data-group="bathMaster">
+                <button type="button" class="chip-btn" data-val="전체 철거">전체 철거</button>
+                <button type="button" class="chip-btn" data-val="덧방">덧방</button>
+                <button type="button" class="chip-btn" data-val="미진행">미진행</button>
+                <button type="button" class="chip-btn active" data-val="미정">미정</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="field-label">바닥재</span>
+            <div class="chip-group" data-group="floor">
+              <button type="button" class="chip-btn" data-val="재사용">재사용</button>
+              <button type="button" class="chip-btn" data-val="장판">장판</button>
+              <button type="button" class="chip-btn active" data-val="강마루">강마루</button>
+              <button type="button" class="chip-btn" data-val="타일">타일</button>
+              <button type="button" class="chip-btn" data-val="원목마루">원목마루</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="field-label">도어(방문)</span>
+            <div class="chip-group" data-group="door">
+              <button type="button" class="chip-btn" data-val="재사용">재사용</button>
+              <button type="button" class="chip-btn" data-val="필름">필름</button>
+              <button type="button" class="chip-btn active" data-val="교체">교체</button>
+              <button type="button" class="chip-btn" data-val="미정">미정</button>
+            </div>
+          </div>
+
+          <div class="consult-row">
+            <div class="field">
+              <span class="field-label">부엌 진행 여부</span>
+              <div class="chip-group" data-group="kitchenFull">
+                <button type="button" class="chip-btn active" data-val="교체">교체</button>
+                <button type="button" class="chip-btn" data-val="필름">필름</button>
+                <button type="button" class="chip-btn" data-val="미진행">미진행</button>
+                <button type="button" class="chip-btn" data-val="미정">미정</button>
+              </div>
+            </div>
+            <div class="field">
+              <span class="field-label">붙박이장 진행 여부</span>
+              <div class="chip-group" data-group="closet">
+                <button type="button" class="chip-btn" data-val="교체">교체</button>
+                <button type="button" class="chip-btn" data-val="필름">필름</button>
+                <button type="button" class="chip-btn" data-val="미진행">미진행</button>
+                <button type="button" class="chip-btn active" data-val="미정">미정</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scope: 부엌 -->
+        <div id="secKitchenOnly" style="display:none;flex-direction:column;gap:14px;">
+          <div class="consult-divider">부엌 세부 항목</div>
+
+          <div class="field">
+            <span class="field-label">거주 여부</span>
+            <div class="chip-group" data-group="kitchenOccupied">
+              <button type="button" class="chip-btn" data-val="사는 집">사는 집</button>
+              <button type="button" class="chip-btn active" data-val="공실">공실</button>
+              <button type="button" class="chip-btn" data-val="미정">미정</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="field-label">부엌 진행 방식</span>
+            <div class="chip-group" data-group="kitchen">
+              <button type="button" class="chip-btn active" data-val="교체">교체</button>
+              <button type="button" class="chip-btn" data-val="필름">필름</button>
+              <button type="button" class="chip-btn" data-val="미정">미정</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="field-label">부엌 벽타일</span>
+            <div class="chip-group" data-group="kitchenTile">
+              <button type="button" class="chip-btn" data-val="교체">교체</button>
+              <button type="button" class="chip-btn" data-val="미교체(유지)">미교체</button>
+              <button type="button" class="chip-btn active" data-val="미정">미정</button>
+            </div>
+          </div>
+
+          <div class="consult-row">
+            <div class="field">
+              <span class="field-label">쿡탑</span>
+              <div class="chip-group" data-group="cooktop">
+                <button type="button" class="chip-btn active" data-val="인덕션">인덕션</button>
+                <button type="button" class="chip-btn" data-val="가스쿡탑">가스쿡탑</button>
+                <button type="button" class="chip-btn" data-val="미정">미정</button>
+              </div>
+            </div>
+            <div class="field">
+              <span class="field-label">식기세척기</span>
+              <div class="chip-group" data-group="dishwasher">
+                <button type="button" class="chip-btn" data-val="사용">사용</button>
+                <button type="button" class="chip-btn" data-val="미사용">미사용</button>
+                <button type="button" class="chip-btn active" data-val="미정">미정</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scope: 욕실 -->
+        <div id="secBathOnly" style="display:none;flex-direction:column;gap:14px;">
+          <div class="consult-divider">욕실 세부 항목</div>
+
+          <div class="field">
+            <span class="field-label">거주 여부</span>
+            <div class="chip-group" data-group="occupied">
+              <button type="button" class="chip-btn" data-val="사는 집">사는 집</button>
+              <button type="button" class="chip-btn active" data-val="공실">공실</button>
+              <button type="button" class="chip-btn" data-val="미정">미정</button>
+            </div>
+          </div>
+
+          <!-- 거실 욕실 카드 -->
+          <div style="padding:14px;border-radius:14px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);display:flex;flex-direction:column;gap:10px;">
+            <span class="field-label" style="color:var(--accent-text);font-size:14px;">거실 욕실</span>
+            <div class="field">
+              <span class="field-label">시공 방식</span>
+              <div class="chip-group" data-group="bathOnlyLiving">
+                <button type="button" class="chip-btn" data-val="전체 철거">전체 철거</button>
+                <button type="button" class="chip-btn" data-val="덧방">덧방</button>
+                <button type="button" class="chip-btn" data-val="미진행">미진행</button>
+                <button type="button" class="chip-btn active" data-val="미정">미정</button>
+              </div>
+            </div>
+            <div id="livingDetailWrap" style="display:flex;flex-direction:column;gap:10px;">
+              <div class="field">
+                <span class="field-label">마감 방식</span>
+                <div class="chip-group" data-group="livingFinish">
+                  <button type="button" class="chip-btn" data-val="타일">타일</button>
+                  <button type="button" class="chip-btn" data-val="한샘바스">한샘바스</button>
+                  <button type="button" class="chip-btn active" data-val="미정">미정</button>
+                </div>
+              </div>
+              <div class="sub-field hidden" id="livingTileSizeWrap">
+                <span class="field-label" style="display:block;margin-bottom:6px;">타일 규격</span>
+                <div class="chip-group" data-group="livingTileSize">
+                  <button type="button" class="chip-btn" data-val="300×600각">300×600각</button>
+                  <button type="button" class="chip-btn" data-val="600각·대형타일">600각·대형타일</button>
+                  <button type="button" class="chip-btn active" data-val="미정">미정</button>
+                </div>
+              </div>
+              <div class="consult-row">
+                <div class="field">
+                  <span class="field-label">수전</span>
+                  <div class="chip-group" data-group="livingFaucet">
+                    <button type="button" class="chip-btn" data-val="유광">유광</button>
+                    <button type="button" class="chip-btn" data-val="무광">무광</button>
+                    <button type="button" class="chip-btn active" data-val="미정">미정</button>
+                  </div>
+                </div>
+                <div class="field">
+                  <span class="field-label">샤워 공간</span>
+                  <div class="chip-group" data-group="livingShower">
+                    <button type="button" class="chip-btn" data-val="욕조">욕조</button>
+                    <button type="button" class="chip-btn" data-val="파티션">파티션</button>
+                    <button type="button" class="chip-btn" data-val="샤워부스">샤워부스</button>
+                    <button type="button" class="chip-btn active" data-val="미정">미정</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 안방 욕실 카드 -->
+          <div style="padding:14px;border-radius:14px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);display:flex;flex-direction:column;gap:10px;">
+            <span class="field-label" style="color:var(--accent-text);font-size:14px;">안방 욕실</span>
+            <div class="field">
+              <span class="field-label">시공 방식</span>
+              <div class="chip-group" data-group="bathOnlyMaster">
+                <button type="button" class="chip-btn" data-val="전체 철거">전체 철거</button>
+                <button type="button" class="chip-btn" data-val="덧방">덧방</button>
+                <button type="button" class="chip-btn" data-val="미진행">미진행</button>
+                <button type="button" class="chip-btn active" data-val="미정">미정</button>
+              </div>
+            </div>
+            <div id="masterDetailWrap" style="display:flex;flex-direction:column;gap:10px;">
+              <div class="field">
+                <span class="field-label">마감 방식</span>
+                <div class="chip-group" data-group="masterFinish">
+                  <button type="button" class="chip-btn" data-val="타일">타일</button>
+                  <button type="button" class="chip-btn" data-val="한샘바스">한샘바스</button>
+                  <button type="button" class="chip-btn active" data-val="미정">미정</button>
+                </div>
+              </div>
+              <div class="sub-field hidden" id="masterTileSizeWrap">
+                <span class="field-label" style="display:block;margin-bottom:6px;">타일 규격</span>
+                <div class="chip-group" data-group="masterTileSize">
+                  <button type="button" class="chip-btn" data-val="300×600각">300×600각</button>
+                  <button type="button" class="chip-btn" data-val="600각·대형타일">600각·대형타일</button>
+                  <button type="button" class="chip-btn active" data-val="미정">미정</button>
+                </div>
+              </div>
+              <div class="consult-row">
+                <div class="field">
+                  <span class="field-label">수전</span>
+                  <div class="chip-group" data-group="masterFaucet">
+                    <button type="button" class="chip-btn" data-val="유광">유광</button>
+                    <button type="button" class="chip-btn" data-val="무광">무광</button>
+                    <button type="button" class="chip-btn active" data-val="미정">미정</button>
+                  </div>
+                </div>
+                <div class="field">
+                  <span class="field-label">샤워 공간</span>
+                  <div class="chip-group" data-group="masterShower">
+                    <button type="button" class="chip-btn" data-val="욕조">욕조</button>
+                    <button type="button" class="chip-btn" data-val="파티션">파티션</button>
+                    <button type="button" class="chip-btn" data-val="샤워부스">샤워부스</button>
+                    <button type="button" class="chip-btn active" data-val="미정">미정</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <label class="field">
+          <span class="field-label">원하시는 분위기 · 요청사항</span>
+          <textarea class="field-textarea" id="cNote" placeholder="예: 화이트&우드 톤, 따뜻한 조명, 주방 확장 희망 등 편하게 적어 주세요"></textarea>
+        </label>
+
+        <div class="sms-box">
+          <div class="sms-box-head">
+            <span>전송될 문자 내용 미리보기</span>
+            <span>010-9981-6921</span>
+          </div>
+          <textarea class="sms-preview" id="smsPreview" readonly></textarea>
+          <div class="sms-actions">
+            <a class="cta-btn cta-primary" id="smsSendBtn" href="sms:01099816921">문자로 바로 보내기 ↗</a>
+            <button class="cta-btn cta-outline" id="selectSmsBtn" type="button">복사</button>
+          </div>
+          <p class="sms-tip">버튼을 누르면 문자 앱에 정리된 내용이 자동으로 채워져요. (PC에서는 <b>복사</b> 후 문자/카톡으로 보내 주세요.)<br>※ 접수 후 2~3일 이내에 순차적으로 해피콜 드려요.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Panel: Location -->
+    <section class="panel" id="panel-location">
+      <div class="section-head">
+        <h2 class="section-title">오시는 길</h2>
+        <span class="section-sub">사전 등록 시 주차 가능</span>
+      </div>
+
+      <div class="card-box">
+        <div class="info-row">
+          <span class="info-label">대리점 매장</span>
+          <span class="info-val">아크디자인스튜디오 본 매장 (서울 동대문구 답십리로 130 래미안위브 301동 상가)<br><span style="font-size:13.5px;color:var(--accent-text);font-weight:700;">※ 자차로 오실 경우 차량번호를 미리 알려 주세요. (사전 주차 등록)</span></span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">한샘디자인파크</span>
+          <span class="info-val">건대 · 논현 · 상봉 지점에서 상담 가능<br><span style="font-size:13.5px;color:var(--accent-text);font-weight:700;">※ 디자인파크는 사전예약이 필수예요.</span></span>
+        </div>
+      </div>
+
+      <div class="card-box">
+        <iframe
+          class="map-frame"
+          src="https://maps.google.com/maps?q=37.571190,127.053872&z=16&output=embed"
+          title="한샘리하우스 아크디자인스튜디오 위치 지도"
+          loading="lazy"></iframe>
+
+        <div class="info-row">
+          <span class="info-label">매장 주소</span>
+          <span class="info-val">서울특별시 동대문구 답십리로 130 답십리 래미안위브 301동 상가</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">상담 가능 시간</span>
+          <span class="info-val">월~토 09:30 – 18:30<br><span style="font-size:13.5px;color:var(--ink-3);font-weight:500;">현장에 있을 경우 통화가 어려울 수 있으니 문자 남겨 주세요.</span></span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">직통 전화</span>
+          <span class="info-val">010-9981-6921 (매장 02-3394-7991)</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">버스</span>
+          <span class="info-val">답십리1동주민센터·래미안위브 정류장 (121, 2013, 2015, 2112)</span>
+        </div>
+
+        <div class="btn-row" style="grid-template-columns:1fr 1fr;">
+          <a class="mini-btn" href="https://m.place.naver.com/place/1938074713/location" target="_blank" rel="noopener">네이버 지도 ↗</a>
+          <a class="mini-btn" href="https://maps.google.com/?cid=4536170455331450097&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener">구글 지도 ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Panel: Links -->
+    <section class="panel" id="panel-links">
+      <div class="section-head">
+        <h2 class="section-title">SNS · 상담 채널</h2>
+        <span class="section-sub">바로 연결</span>
+      </div>
+
+      <div class="link-list">
+        <a class="link-item" href="https://form.naver.com/response/tjbFDhm-m44iNUAmlkOAbg" target="_blank" rel="noopener">
+          <div>
+            <div class="link-title">사전질문지 작성 (네이버 폼)</div>
+            <div class="link-desc">현장 정보 남기고 빠른 상담 예약</div>
+          </div>
+          <span class="link-arrow">↗</span>
+        </a>
+        <a class="link-item" href="https://booking.naver.com/booking/13/bizes/871993" target="_blank" rel="noopener">
+          <div>
+            <div class="link-title">네이버 상담 예약</div>
+            <div class="link-desc">방문 상담 일정 선택</div>
+          </div>
+          <span class="link-arrow">↗</span>
+        </a>
+        <a class="link-item" href="https://blog.naver.com/arch_d01" target="_blank" rel="noopener">
+          <div>
+            <div class="link-title">아크디자인스튜디오 블로그</div>
+            <div class="link-desc">시공사례 58편 이상 보기</div>
+          </div>
+          <span class="link-arrow">↗</span>
+        </a>
+        <a class="link-item" href="https://www.instagram.com/archdesign_official/" target="_blank" rel="noopener">
+          <div>
+            <div class="link-title">아크디자인 공식 인스타그램</div>
+            <div class="link-desc">@archdesign_official</div>
+          </div>
+          <span class="link-arrow">↗</span>
+        </a>
+        <a class="link-item" href="https://www.instagram.com/arch_uyoung/" target="_blank" rel="noopener">
+          <div>
+            <div class="link-title">송유영 실장 인스타그램</div>
+            <div class="link-desc">@arch_uyoung</div>
+          </div>
+          <span class="link-arrow">↗</span>
+        </a>
+        <a class="link-item" href="https://remodeling.hanssem.com/expert/00037871" target="_blank" rel="noopener">
+          <div>
+            <div class="link-title">한샘몰 송유영 실장 프로필</div>
+            <div class="link-desc">고객 후기 ★5.0 · BEST RD 인증 · 시공 콘텐츠</div>
+          </div>
+          <span class="link-arrow">↗</span>
+        </a>
+        <a class="link-item" href="https://remodeling.hanssem.com/shop/2166" target="_blank" rel="noopener">
+          <div>
+            <div class="link-title">한샘몰 대리점 페이지</div>
+            <div class="link-desc">한샘리하우스 아크디자인 스튜디오</div>
+          </div>
+          <span class="link-arrow">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <div class="footer-edit" style="color:var(--ink-3);font-size:12.5px;">
+      © ARCH DESIGN STUDIO · 송유영 실장
+    </div>
+  </div>
+
+  <!-- Sticky Bottom CTA -->
+  <div class="sticky-bar">
+    <div class="sticky-inner">
+      <div class="sticky-copy">
+        <strong>부담 없이 간편 문의 남기기</strong>
+        <span>항목만 고르면 정리된 문자로 바로 보내져요</span>
+      </div>
+      <button class="sticky-cta" id="goConsultBtn" type="button">간편 문의</button>
+    </div>
+  </div>
+
+  <!-- Business Card Modal -->
+  <div class="modal-backdrop" id="bizBackdrop" role="dialog" aria-modal="true" aria-label="모바일 명함">
+    <div class="biz-modal">
+      <div class="biz-head">
+        <img class="biz-logo" src="logo.png" alt="아크디자인스튜디오 로고">
+        <button class="btn-close" id="closeBizCard" type="button" aria-label="닫기">✕</button>
+      </div>
+      <div class="biz-studio">ARCH DESIGN STUDIO</div>
+      <h2 class="biz-name">송유영</h2>
+      <p class="biz-role">실장 / 한샘리하우스 아크디자인스튜디오</p>
+
+      <div class="biz-details">
+        <div><strong>전화</strong> 010-9981-6921</div>
+        <div><strong>상담시간</strong> 09:30 – 18:30 (현장 시 문자)</div>
+        <div><strong>이메일</strong> arch_d01@naver.com</div>
+        <div><strong>인스타</strong> @archdesign_official</div>
+        <div><strong>블로그</strong> blog.naver.com/arch_d01</div>
+        <div><strong>주소</strong> 서울 동대문구 답십리로 130 301동 상가</div>
+      </div>
+
+      <div class="biz-actions">
+        <a class="cta-btn cta-primary" id="saveVcf" href="#" download="송유영_아크디자인스튜디오.vcf">연락처 저장</a>
+        <a class="cta-btn cta-secondary" href="tel:01099816921">전화 걸기</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  // Tabs
+  const tabs = document.querySelectorAll(".tab");
+  const panels = document.querySelectorAll(".panel");
+  tabs.forEach(tab => {
+    tab.addEventListener("click", () => {
+      const key = tab.dataset.tab;
+      tabs.forEach(t => t.classList.toggle("active", t === tab));
+      panels.forEach(p => p.classList.toggle("active", p.id === "panel-" + key));
+      sessionStorage.setItem("arch_active_tab_v2", key);
+    });
+  });
+
+  const savedTab = sessionStorage.getItem("arch_active_tab_v2");
+  if (savedTab) {
+    const targetTab = document.querySelector(`.tab[data-tab="${savedTab}"]`);
+    if (targetTab) targetTab.click();
+  }
+
+  // FAQ Accordion
+  document.querySelectorAll(".faq-q").forEach(btn => {
+    btn.addEventListener("click", () => {
+      btn.closest(".faq-item").classList.toggle("open");
+    });
+  });
+
+  // Modal
+  const backdrop = document.getElementById("bizBackdrop");
+  document.getElementById("openBizCard").addEventListener("click", () => {
+    backdrop.classList.add("open");
+  });
+  document.getElementById("closeBizCard").addEventListener("click", () => {
+    backdrop.classList.remove("open");
+  });
+  backdrop.addEventListener("click", e => {
+    if (e.target === backdrop) backdrop.classList.remove("open");
+  });
+
+  // vCard download
+  const vcf = [
+    "BEGIN:VCARD",
+    "VERSION:3.0",
+    "N:송;유영;;;",
+    "FN:송유영 실장 (아크디자인스튜디오)",
+    "ORG:한샘리하우스 아크디자인스튜디오",
+    "TITLE:실장",
+    "TEL;TYPE=CELL,VOICE:010-9981-6921",
+    "TEL;TYPE=WORK,VOICE:02-3394-7991",
+    "EMAIL;TYPE=WORK:arch_d01@naver.com",
+    "URL:https://blog.naver.com/arch_d01",
+    "ADR;TYPE=WORK:;;답십리로 130 래미안위브 301동 상가;동대문구;서울특별시;;KR",
+    "END:VCARD"
+  ].join("\r\n");
+  const vcfBlob = new Blob([vcf], { type: "text/vcard;charset=utf-8" });
+  document.getElementById("saveVcf").href = URL.createObjectURL(vcfBlob);
+
+  // Sticky button jumps straight to consultation form tab
+  const goConsultBtn = document.getElementById("goConsultBtn");
+  if (goConsultBtn) {
+    goConsultBtn.addEventListener("click", () => {
+      const consultTab = document.querySelector('.tab[data-tab="consult"]');
+      if (consultTab) {
+        consultTab.click();
+        consultTab.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    });
+  }
+
+  // Consultation SMS builder
+  const smsState = {
+    size: "30평대",
+    scope: "전체 리모델링",
+    expand: "미정",
+    window: "미정",
+    ac: "미정",
+    bathLiving: "미정",
+    bathMaster: "미정",
+    floor: "강마루",
+    door: "교체",
+    kitchenFull: "교체",
+    closet: "미정",
+    kitchenOccupied: "공실",
+    kitchen: "교체",
+    kitchenTile: "미정",
+    cooktop: "인덕션",
+    dishwasher: "미정",
+    occupied: "공실",
+    bathOnlyLiving: "미정",
+    livingFinish: "미정",
+    livingTileSize: "미정",
+    livingFaucet: "미정",
+    livingShower: "미정",
+    bathOnlyMaster: "미정",
+    masterFinish: "미정",
+    masterTileSize: "미정",
+    masterFaucet: "미정",
+    masterShower: "미정"
+  };
+  const cName = document.getElementById("cName");
+  const cPhone = document.getElementById("cPhone");
+  const cApt = document.getElementById("cApt");
+  const cBudget = document.getElementById("cBudget");
+  const cDate = document.getElementById("cDate");
+  const cAcCount = document.getElementById("cAcCount");
+  const cAcBrand = document.getElementById("cAcBrand");
+  const secFull = document.getElementById("secFull");
+  const secKitchenOnly = document.getElementById("secKitchenOnly");
+  const secBathOnly = document.getElementById("secBathOnly");
+  const acDetailWrap = document.getElementById("acDetailWrap");
+  const livingDetailWrap = document.getElementById("livingDetailWrap");
+  const livingTileSizeWrap = document.getElementById("livingTileSizeWrap");
+  const masterDetailWrap = document.getElementById("masterDetailWrap");
+  const masterTileSizeWrap = document.getElementById("masterTileSizeWrap");
+  const cNote = document.getElementById("cNote");
+  const smsPreview = document.getElementById("smsPreview");
+  const selectSmsBtn = document.getElementById("selectSmsBtn");
+  const smsSendBtn = document.getElementById("smsSendBtn");
+
+  function syncConditionalFields() {
+    if (secFull) secFull.style.display = smsState.scope === "전체 리모델링" ? "flex" : "none";
+    if (secKitchenOnly) secKitchenOnly.style.display = smsState.scope === "부엌" ? "flex" : "none";
+    if (secBathOnly) secBathOnly.style.display = smsState.scope === "욕실" ? "flex" : "none";
+    if (acDetailWrap) {
+      acDetailWrap.classList.toggle("hidden", smsState.ac === "미진행");
+    }
+    if (livingDetailWrap) {
+      livingDetailWrap.style.display = smsState.bathOnlyLiving === "미진행" ? "none" : "flex";
+    }
+    if (livingTileSizeWrap) {
+      livingTileSizeWrap.classList.toggle("hidden", smsState.livingFinish !== "타일");
+    }
+    if (masterDetailWrap) {
+      masterDetailWrap.style.display = smsState.bathOnlyMaster === "미진행" ? "none" : "flex";
+    }
+    if (masterTileSizeWrap) {
+      masterTileSizeWrap.classList.toggle("hidden", smsState.masterFinish !== "타일");
+    }
+  }
+
+  function formatBathDetail(method, finish, tileSize, faucet, shower) {
+    if (method === "미진행") return "미진행";
+    const finishText = finish === "타일" ? `타일 (${tileSize})` : finish;
+    return `${method} / ${finishText} / 수전 ${faucet} / ${shower}`;
+  }
+
+  function formatAcLine() {
+    if (smsState.ac === "미진행") return "미진행";
+    const cnt = (cAcCount && cAcCount.value || "").trim();
+    const brd = (cAcBrand && cAcBrand.value || "").trim();
+    const extra = [cnt, brd].filter(Boolean).join(" / ");
+    return extra ? `${smsState.ac} (${extra})` : smsState.ac;
+  }
+
+  function updateSmsPreview() {
+    if (!smsPreview) return;
+    syncConditionalFields();
+    const lines = [
+      `[아크디자인스튜디오 간편 문의 · ${smsState.scope}]`,
+      `• 성함: ${(cName.value || "").trim() || "(미입력)"}`,
+      `• 연락처: ${(cPhone.value || "").trim() || "(미입력)"}`,
+      `• 현장: ${(cApt.value || "").trim() || "(미입력)"}`,
+      `• 평형: ${smsState.size}`,
+      `• 예산: ${(cBudget.value || "").trim() || "상담 후 결정"}`,
+      `• 희망시기: ${(cDate.value || "").trim() || "미정"}`
+    ];
+
+    if (smsState.scope === "전체 리모델링") {
+      lines.push(
+        "",
+        "[전체 리모델링 세부 항목]",
+        `• 확장: ${smsState.expand}`,
+        `• 창호: ${smsState.window}`,
+        `• 시스템에어컨: ${formatAcLine()}`,
+        `• 욕실(거실): ${smsState.bathLiving}`,
+        `• 욕실(안방): ${smsState.bathMaster}`,
+        `• 바닥: ${smsState.floor}`,
+        `• 도어: ${smsState.door}`,
+        `• 부엌: ${smsState.kitchenFull}`,
+        `• 붙박이장: ${smsState.closet}`
+      );
+    } else if (smsState.scope === "부엌") {
+      lines.push(
+        "",
+        "[부엌 세부 항목]",
+        `• 거주 여부: ${smsState.kitchenOccupied}`,
+        `• 부엌 방식: ${smsState.kitchen}`,
+        `• 벽타일: ${smsState.kitchenTile}`,
+        `• 쿡탑: ${smsState.cooktop}`,
+        `• 식기세척기: ${smsState.dishwasher}`
+      );
+    } else if (smsState.scope === "욕실") {
+      lines.push(
+        "",
+        "[욕실 세부 항목]",
+        `• 거주 여부: ${smsState.occupied}`,
+        `• 거실 욕실: ${formatBathDetail(smsState.bathOnlyLiving, smsState.livingFinish, smsState.livingTileSize, smsState.livingFaucet, smsState.livingShower)}`,
+        `• 안방 욕실: ${formatBathDetail(smsState.bathOnlyMaster, smsState.masterFinish, smsState.masterTileSize, smsState.masterFaucet, smsState.masterShower)}`
+      );
+    }
+
+    lines.push("", `• 요청사항: ${(cNote.value || "").trim() || "없음"}`);
+    const body = lines.join("\n");
+    smsPreview.value = body;
+    if (smsSendBtn) {
+      smsSendBtn.href = "sms:01099816921?body=" + encodeURIComponent(body);
+    }
+  }
+
+  document.querySelectorAll(".chip-group").forEach(group => {
+    const key = group.dataset.group;
+    group.querySelectorAll(".chip-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        group.querySelectorAll(".chip-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        smsState[key] = btn.dataset.val;
+        updateSmsPreview();
+      });
+    });
+  });
+
+  [cName, cPhone, cApt, cBudget, cDate, cAcCount, cAcBrand, cNote].forEach(el => {
+    if (el) el.addEventListener("input", updateSmsPreview);
+  });
+
+  if (selectSmsBtn && smsPreview) {
+    selectSmsBtn.addEventListener("click", () => {
+      smsPreview.focus();
+      smsPreview.select();
+      smsPreview.setSelectionRange(0, smsPreview.value.length);
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(smsPreview.value).catch(() => {});
+      }
+      const toast = document.getElementById("toast");
+      if (toast) {
+        toast.textContent = "복사됐어요! 문자나 카톡에 붙여 보내 주세요.";
+        toast.classList.add("show");
+        setTimeout(() => toast.classList.remove("show"), 2200);
+      }
+    });
+  }
+
+  updateSmsPreview();
+</script>
+</body>
+</html>
