@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:송;유영;;;
+FN;CHARSET=UTF-8:송유영 실장 (아크디자인스튜디오)
+ORG;CHARSET=UTF-8:한샘리하우스 아크디자인스튜디오
+TITLE;CHARSET=UTF-8:실장
+TEL;TYPE=CELL,VOICE:010-9981-6921
+TEL;TYPE=WORK,VOICE:02-3394-7991
+EMAIL;TYPE=WORK:arch_d01@naver.com
+URL:https://archd01.github.io/
+ADR;TYPE=WORK;CHARSET=UTF-8:;;답십리로 130 래미안위브 301동 상가;동대문구;서울특별시;;KR
+NOTE;CHARSET=UTF-8:인테리어 리모델링 상담 · 월~토 09:30-18:30
+END:VCARD
